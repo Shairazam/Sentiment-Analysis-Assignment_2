@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+nltk
+emoji
+gensim
+mlflow>=2.14
+matplotlib
+seaborn
+jupyter
+# BERT (GPU recommended)
+torch
+transformers
